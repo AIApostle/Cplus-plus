@@ -8,7 +8,7 @@ int main(){
     double answer;
     std::cout << "C++ Calculator\n1.Add\n2.Substract\n3.Multiply\n4.Divide\nChoose An Operation......";
     std::cin >> ops;
-    std::cout << "Enter First Number...";
+    std::cout << "Enter First Number......";
     std::cin >> num1;
     std::cout << "Enter Second Number...";
     std::cin >> num2;
